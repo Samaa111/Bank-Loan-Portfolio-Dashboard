@@ -1,0 +1,25 @@
+{
+  "name": "Warm Modern Theme",
+  "dataColors": [
+    "#b23a3a",
+    "#f6d36b",
+    "#f1a55d",
+    "#e8794a",
+    "#f4b183",
+    "#f8d7c4",
+    "#efb5a0",
+    "#ec8b7a"
+  ],
+  "background": "#f5f3f0",
+  "foreground": "#151e26",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "titleText": [{ "color": { "solid": { "color": "#151e26" }}, "fontSize": 14, "fontFamily": "Segoe UI Semibold" }],
+        "labelText": [{ "color": { "solid": { "color": "#6c6c67" }}, "fontSize": 11 }],
+        "background": [{ "color": { "solid": { "color": "#ffffff" }}, "transparency": 0 }],
+        "border": [{ "color": { "solid": { "color": "#b23a3a" }}, "radius": 8 }]
+      }
+    }
+  }
+}
